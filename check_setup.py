@@ -14,6 +14,6 @@ plt.xlabel("x"); plt.ylabel("x squared")
 plt.grid(True)
 plt.show()
 
-print("Hello2")
+print("Hello")
 
 print("25EC01020")
